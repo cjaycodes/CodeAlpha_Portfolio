@@ -1,0 +1,135 @@
+body {
+  font-family: 'Arial', sans-serif;  /* clean and modern font */
+  background-color: #000000;         /* light gray background */
+  color: #333;                       /* dark text for readability */
+  display: flex;
+  flex-direction: column;
+  align-items: center;               /* center content horizontally */
+  min-height: 100vh;                 /* take full viewport height */
+  padding: 20px;
+}
+
+
+
+
+nav{
+width: 100%;
+display: flex;
+justify-content: space-between;
+gap: 150px;
+background-color: #030303;
+}
+nav a{
+  color: white;
+  gap: 190px;
+ text-decoration: none;
+}
+nav a:hover{
+  color: rgb(245, 217, 0);
+}
+.input{
+  width: 100%;
+  padding: 12px 0.5px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  margin-top: 40px;
+  justify-content: center;
+  align-items: center;
+}
+.input2{
+  width: 100%;
+  padding: 10px 15px;     /* smaller padding so text starts at top */
+  height: 150px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 16px;
+  background-color: #f9f9f9;
+  transition: 0.3s;
+  resize: none;
+    justify-content: center;
+  align-items: center;
+}
+
+.input2::placeholder {
+  text-align: left;
+  padding-top: 0;          /* start from top */
+}
+
+
+.input2:focus {
+  border-color: #f5d900;
+  background-color: #fff;
+  box-shadow: 0 0 5px rgba(245, 217, 0, 0.5);
+}
+
+
+
+.input:focus {
+  outline: none;           /* Remove default outline */
+  border-color: #f5d900;  /* Highlight border on focus */
+  background-color: #fff;  /* Slightly brighter background on focus */
+  box-shadow: 0 0 5px rgba(245, 217, 0, 0.5); /* Glow effect */
+}
+#container form{
+width: 100%;
+  margin: auto;          /* centers the whole block */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; 
+   
+}
+
+.contact-container{
+  width: 100%;
+  margin: auto;          /* centers the whole block */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; 
+   
+}
+.btn{
+  background-color: #c1ab00;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 20px;
+  justify-content: center;
+  align-items: center;
+}
+.btn:hover{
+  background-color: #fadd00;
+}
+#contact{
+  color: white;
+  justify-content: center;
+  align-items: center;
+}
+#contact a{
+  color: white;
+
+  justify-content: center;
+  align-items: center;
+}
+#contact p{
+    justify-content: center;
+  align-items: center;
+}
+#contact a:hover{
+  color: #fadd00;
+  justify-content: center;
+  align-items: center;
+}
+h2{
+    color: white;
+  justify-content: center;
+  align-items: center;
+}

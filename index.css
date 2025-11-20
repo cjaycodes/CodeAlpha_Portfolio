@@ -1,0 +1,194 @@
+body {
+  font-family: 'Arial', sans-serif;  /* clean and modern font */
+  background-color: #000000;         /* light gray background */
+  color: #333;                       /* dark text for readability */
+  display: flex;
+  flex-direction: column;
+  align-items: center;               /* center content horizontally */
+  min-height: 100vh;                 /* take full viewport height */
+  padding: 20px;
+}
+
+/* Section spacing */
+section {
+  background-color: #000000;           /* white card look */
+  padding: 30px;
+  margin: 20px 0;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 90%;
+  max-width: 600px;
+  text-align: center;               /* center text inside section */
+}
+h2{
+  color: white;
+}
+
+
+
+
+nav{
+width: 100%;
+display: flex;
+justify-content: space-between;
+gap: 150px;
+background-color: #030303;
+}
+nav a{
+  color: white;
+  gap: 190px;
+ text-decoration: none;
+}
+nav a:hover{
+  color: rgb(245, 217, 0);
+}
+section img {
+  width: 150px;         
+  height: 150px;        
+  border-radius: 50%;   
+  display: block;
+  margin: 20px auto;   
+  object-fit: cover;    
+  background: none;
+  display: flex;
+}
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h5{
+  color: white;
+  font-weight: 200;
+}
+.about{
+  color: white;
+  text-decoration: underline;
+}
+.about:hover{
+  color: rgb(245, 217, 0);
+  cursor: pointer;
+}
+.skills{
+  color: white;
+  text-decoration: underline;
+}
+.skills:hover{
+  color: rgb(245, 217, 0);
+  cursor: pointer;
+}
+.section-skills{
+ display: flex;
+  justify-content: center;    
+  align-items: center;         
+  gap: 20px;                 
+  flex-wrap: wrap;             
+  background-color: rgb(18, 18, 18);
+  padding: 20px;               
+  border-radius: 10px;   
+  white-space: nowrap;
+    overflow-x: auto;   
+      object-fit: contain;       
+}
+.section-skills img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  padding: 15px;
+   object-fit: contain;
+  background-color: rgb(255, 255, 255);
+}
+#projects {
+  display: flex;              /* makes children horizontal */
+  justify-content: space-between; /* spaces them out */
+  gap: 20px;                  /* optional extra spacing */
+  padding: 20px;
+  justify-content: center;
+}
+
+.projects{
+  color: white;
+  text-decoration: underline;
+
+}
+.projects:hover{
+  color: rgb(245, 217, 0);
+  cursor: pointer;
+}  
+.web-dev{
+ background-color: rgb(40, 40, 40); 
+  color: white;
+
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1; 
+  text-align: center;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.web-dev {
+  background-color: rgb(40, 40, 40);
+  color: white;
+  display: flex;
+  flex-direction: column; /* stack content vertically */
+  align-items: center;    /* center content horizontally */
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1;                /* make cards take equal width */
+  margin: 10px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* smooth transition */
+}
+
+/* Hover effect */
+.web-dev:hover {
+  transform: scale(1.05);          /* slightly bigger */
+  box-shadow: 0 5px 15px rgba(245, 217, 0, 0.3); /* subtle glow/shadow */
+  cursor: pointer;
+}
+
+img {
+  background-color: rgb(40, 40, 40);
+  color: white;
+  display: flex;
+  flex-direction: column; /* stack content vertically */
+  align-items: center;    /* center content horizontally */
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1;                /* make cards take equal width */
+  margin: 10px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* smooth transition */
+}
+
+.section-skills img:hover {
+  transform: scale(1.05);                       /* slightly bigger */
+  box-shadow: 0 5px 15px rgba(245, 217, 0, 0.3); /* subtle glow/shadow */
+  cursor: pointer;
+}
+
+.btn1{
+   background-color: #c1ab00;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 20px;
+}
+.btn1:hover{
+   background-color: #fadd00;
+}
+a{
+  color: white;
+ text-decoration: none;
+ justify-content: center;
+}
+a:hover{
+  color: rgb(245, 217, 0);
+}
